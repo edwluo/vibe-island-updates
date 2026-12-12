@@ -1,0 +1,61 @@
+# The only way the public feed changes. Pushing to this repository deploys nothing.
+name: feed
+run-name: ${{ inputs.action }} ${{ inputs.id }}
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: publish, withdraw, or redeploy what is already published
+        required: true
+        type: choice
+        options: [publish, withdraw, redeploy]
+      id:
+        description: unique request id, shown in the run name
+        required: true
+      request:
+        description: release request as JSON; unused by redeploy
+        required: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: feed
+  cancel-in-progress: false
+jobs:
+  feed:
+    # Reading the installer needs macOS; a withdrawal only edits text and starts faster on Linux.
+    runs-on: ${{ inputs.action == 'publish' && 'macos-15' || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main, path: tool, persist-credentials: false }
+      - uses: actions/checkout@v5
+        with: { ref: published, path: site }
+      - name: Check the request and write the next feed
+        env:
+          REQUEST: ${{ inputs.request }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          printf '%s' "$REQUEST" > "$RUNNER_TEMP/request.json"
+          python3 -I tool/gate.py "$ACTION" --site site --request "$RUNNER_TEMP/request.json"
+      - name: Record it
+        working-directory: site
+        env:
+          ID: ${{ inputs.id }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add appcast.xml records
+          git diff --cached --quiet || git commit -m "$ACTION $ID"
+          git push origin HEAD:published
+      - name: Collect the site without Git data
+        run: |
+          mkdir "$RUNNER_TEMP/public"
+          git -C site archive HEAD | tar -x -C "$RUNNER_TEMP/public"
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: "${{ runner.temp }}/public" }
+      - uses: actions/deploy-pages@v4
