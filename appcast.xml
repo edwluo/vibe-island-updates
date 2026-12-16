@@ -7,6 +7,65 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.0.60</title>
+            <pubDate>Wed, 16 Dec 2026 13:19:31 GMT</pubDate>
+            <sparkle:version>1.0.60</sparkle:version>
+            <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
+            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+        <!-- whats-new -->
+        <!-- whats-new-id: custom-usage-sources -->
+        <!-- whats-new-since: 1.0.60 -->
+        <h2 data-kind="highlight">Highlights</h2>
+
+        <ul>
+          <li><strong>Custom usage sources</strong>: In Settings → Usage, click Add source, choose a type, then enter its details. Connect a New API relay or push balances and quotas from a script, and set low balance alerts.</li>
+          <li><strong>Smoother MacBook Pro island integration (Beta)</strong>: On MacBook Pro models with a system island, Vibe Island centers more precisely over it. By default, Vibe Island moves aside when the system island expands for an activity. If the pill on the right disappears, hover where it was to bring it back.</li>
+        </ul>
+
+        <h2>New Features</h2>
+
+        <ul>
+          <li><strong>DeepSeek balances</strong>: The island detects your local DSH configuration or uses a directory you choose. Label multiple API keys and check each balance separately without duplicate entries.</li>
+          <li><strong>Devin Enterprise usage</strong>: In Usage settings, enterprise admins can connect an organization to see ACU usage, the limit and the reset time for the current cycle.</li>
+          <li><strong>Automatic Codex reset cards (opt-in)</strong>: Turn on “Automatically use expiring reset cards” in Usage settings. It’s off by default.</li>
+        </ul>
+
+        <h2>Improvements</h2>
+
+        <ul>
+          <li><strong>Redesigned Usage settings</strong>: Frequently used sources and accounts come first. Use the switch to turn tracking on or off and click a source to open its details panel. Display options, alerts and automatic actions have separate sections. When reset cards are available, the Codex row shows how many you have.</li>
+          <li><strong>Local links in completion cards</strong>: Click a localhost address to open it in your browser, even in inline code.</li>
+        </ul>
+
+        <h2>Fixes</h2>
+
+        <ul>
+          <li><strong>License checks after login</strong>: If the network isn’t ready when you log in to your Mac, Vibe Island retries verification of your saved license. If your Mac is already registered, it keeps its existing seat.</li>
+          <li><strong>Claude Code plan approvals</strong>: When Claude Code needs you to approve a plan in the terminal, the island now alerts you instead of continuing to show the task as running.</li>
+          <li><strong>Codex Desktop questions and approvals</strong>: When you answer a question or allow similar commands on the island, it now identifies unnamed chats and chats with identical names more reliably. If the question panel closes at the end of a turn, the island hands the question back to Codex instead of switching chats to try to answer it.</li>
+          <li><strong>OpenBot sessions</strong>: Project names are more accurate, background jobs are filtered out, and usage from a different Antigravity account on your Mac no longer gets attributed to the session.</li>
+          <li><strong>Antigravity confirmations and usage</strong>: The island now identifies pending confirmations more reliably and can find your local account on first use.</li>
+          <li><strong>Claude extra usage</strong>: A zero in desktop history no longer overrides the status and amount reported by the server.</li>
+          <li><strong>Oh My Pi subtasks</strong>: After you switch chats, subtasks stay with the chat that started them. Worker threads no longer create extra main cards.</li>
+        </ul>
+        ]]></description>
+            <sparkle:releaseNotesLink xml:lang="en">https://dl.vibeisland.app/release-notes/1.0.60/en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://dl.vibeisland.app/release-notes/1.0.60/zh-Hans.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://dl.vibeisland.app/release-notes/1.0.60/zh-Hant.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://dl.vibeisland.app/release-notes/1.0.60/ja.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://dl.vibeisland.app/release-notes/1.0.60/ko.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://dl.vibeisland.app/release-notes/1.0.60/fr.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://dl.vibeisland.app/release-notes/1.0.60/de.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419">https://dl.vibeisland.app/release-notes/1.0.60/es.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-BR">https://dl.vibeisland.app/release-notes/1.0.60/pt-BR.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://dl.vibeisland.app/release-notes/1.0.60/ru.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="he">https://dl.vibeisland.app/release-notes/1.0.60/he.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.vibeisland.app/VibeIsland-1.0.60.dmg" length="51991706" type="application/octet-stream" sparkle:edSignature="yYP5M65RW0QetKwEU2D+uBDaRSuJ1uK3aV3tF9NTpgLSOMNTkoRf5cxYV/b2RVxiRY9R9vhCHTt/HheaGWoRAQ==" />
+        </item>
+
+        <item>
             <title>Version 1.0.59</title>
             <pubDate>Sat, 12 Dec 2026 03:47:23 +0800</pubDate>
             <sparkle:version>1.0.59</sparkle:version>

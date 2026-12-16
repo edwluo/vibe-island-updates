@@ -1,0 +1,24 @@
+{
+  "approval": "94df0dd0157e",
+  "commit": "66a70b334a81b3f3d825e42422e2a49ee43c39fd",
+  "critical": false,
+  "dmg_sha256": "8b70c6aa1d2d970d96e01fa89ce18e523a66867c136440887f1570b334fc26b9",
+  "feed_sha256": "3d1dfcf78404da13284a35078e02aef90692e420238951f1b572c062c3db48de",
+  "published_at": "Wed, 16 Dec 2026 13:19:31 GMT",
+  "rollout": "regular",
+  "state": "published",
+  "steps": {
+    "build": "pass",
+    "freeze": "pass",
+    "notarize": "pass",
+    "objects": "pass",
+    "publishable": "pass",
+    "remote-agents": "pass",
+    "signature": "pass",
+    "symbols": "pass",
+    "tag": "pass",
+    "tests": "pass",
+    "upgrade": "pass"
+  },
+  "version": "1.0.60"
+}
