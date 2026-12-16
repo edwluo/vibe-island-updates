@@ -17,8 +17,6 @@ on:
         required: false
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
   group: feed
   cancel-in-progress: false
@@ -27,8 +25,6 @@ jobs:
     # Reading the installer needs macOS; a withdrawal only edits text and starts faster on Linux.
     runs-on: ${{ inputs.action == 'publish' && 'macos-15' || 'ubuntu-latest' }}
     timeout-minutes: 15
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v5
         with: { ref: main, path: tool, persist-credentials: false }
@@ -58,4 +54,16 @@ jobs:
           git -C site archive HEAD | tar -x -C "$RUNNER_TEMP/public"
       - uses: actions/upload-pages-artifact@v4
         with: { path: "${{ runner.temp }}/public" }
+  # Deploy in its own job: the site artifact is registered once the job that uploaded it ends.
+  # Deploying in the same job raced that registration and failed with "No artifacts named github-pages".
+  deploy:
+    needs: feed
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
       - uses: actions/deploy-pages@v4
