@@ -158,7 +158,11 @@ def verify_signature(message, signature, public_key=None):
 
 # ---------------------------------------------------------------- downloads
 def download(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "vibe-island-release-gate", "Cache-Control": "no-cache"})
+    headers = {"User-Agent": "vibe-island-release-gate", "Cache-Control": "no-cache"}
+    if url.startswith(f"{CDN}/release-notes/"):
+        # Request the original bytes, not the CDN's browser view with analytics.
+        headers["Accept"] = "*/*"
+    request = urllib.request.Request(url, headers=headers)
     for attempt in range(4):
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
