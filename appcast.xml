@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.0.61</title>
+            <pubDate>Tue, 22 Dec 2026 16:44:44 GMT</pubDate>
+            <sparkle:version>1.0.61</sparkle:version>
+            <sparkle:shortVersionString>1.0.61</sparkle:shortVersionString>
+            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+        <!-- whats-new -->
+        <!-- whats-new-id: island-1-0-61 -->
+        <!-- whats-new-since: 1.0.61 -->
+        <h2>New Features</h2>
+
+        <ul>
+          <li><strong>Track Devin CLI usage (opt-in)</strong>: After signing in to Devin CLI on this Mac, choose Devin CLI under Settings → Usage → Add source to see your personal plan’s remaining quota.</li>
+        </ul>
+
+        <h2>Improvements</h2>
+
+        <ul>
+          <li><strong>Settings opens faster</strong>: You can use other settings while the “Launch at Login” switch loads for the first time.</li>
+        </ul>
+
+        <h2>Fixes</h2>
+
+        <ul>
+          <li><strong>Antigravity 2.42.0 connection on Mac</strong>: After the update to 2.42.0, the island could fail to show your remaining quota, send answers or submit approvals. It now uses the updated connection method.</li>
+          <li><strong>Claude usage no longer shows “—”</strong>: When your Claude sign-in expires, the island uses the usage figures from the Claude Code status line instead.</li>
+          <li><strong>New agy sign-in method</strong>: The island now checks usage with the same sign-in method as agy to avoid asking you to sign in again.</li>
+          <li><strong>Fewer extra Antigravity tool prompts</strong>: Antigravity now decides when to ask for confirmation based on your own settings.</li>
+          <li><strong>Click a Claude Code background session to return to the terminal</strong>: The island recognizes the new install directory in Claude Code 2.1.349, supports background sessions in local tmux panes, and switches to the right tab in Ghostty 1.4.</li>
+          <li><strong>Open background sessions even when Ghostty is closed</strong>: If Ghostty isn’t running, clicking a background session card launches Ghostty and attaches to that session.</li>
+          <li><strong>Reopen the island right after collapsing it</strong>: After pressing Esc or clicking to collapse the island, move the pointer away and back to expand it again.</li>
+          <li><strong>Window switching in Stage Manager</strong>: The island now checks windows in the side strip. If it can’t locate a specific Cursor window, it brings the running Cursor app forward.</li>
+          <li><strong>Fewer stale Codex questions</strong>: Terminal questions expire with their turn. Desktop questions appear only when the island can confirm an active prompt in the conversation.</li>
+          <li><strong>Return to Rex for remote sessions</strong>: When you use SSH in Rex, clicking a session now targets Rex rather than whichever app was in front.</li>
+          <li><strong>Find Codex over SSH</strong>: When multiple terminals share a remote Codex process, the island uses the session to find the terminal you’re working in.</li>
+          <li><strong>Separate balance and quota readings</strong>: The first quota row in usage source details no longer repeats your balance.</li>
+          <li><strong>Menu bar checks on macOS 27</strong>: The island now checks the menu bar on demand to avoid listing unrelated apps in permission notices.</li>
+        </ul>
+        ]]></description>
+            <sparkle:releaseNotesLink xml:lang="en">https://dl.vibeisland.app/release-notes/1.0.61/en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://dl.vibeisland.app/release-notes/1.0.61/zh-Hans.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://dl.vibeisland.app/release-notes/1.0.61/zh-Hant.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://dl.vibeisland.app/release-notes/1.0.61/ja.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://dl.vibeisland.app/release-notes/1.0.61/ko.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://dl.vibeisland.app/release-notes/1.0.61/fr.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://dl.vibeisland.app/release-notes/1.0.61/de.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419">https://dl.vibeisland.app/release-notes/1.0.61/es.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-BR">https://dl.vibeisland.app/release-notes/1.0.61/pt-BR.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://dl.vibeisland.app/release-notes/1.0.61/ru.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="he">https://dl.vibeisland.app/release-notes/1.0.61/he.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.vibeisland.app/VibeIsland-1.0.61.dmg" length="52581205" type="application/octet-stream" sparkle:edSignature="mBOR8Cx9olMjLrccBJp5cS4z3xtESoHR5RkL+hsRz392+rPNwanVM0YgNgwStHgK7jXlJe7esVjLuE9A76utBQ==" />
+        </item>
+
+        <item>
             <title>Version 1.0.60</title>
             <pubDate>Wed, 16 Dec 2026 13:19:31 GMT</pubDate>
             <sparkle:version>1.0.60</sparkle:version>
