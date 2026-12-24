@@ -7,6 +7,51 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.0.62</title>
+            <pubDate>Thu, 24 Dec 2026 10:40:39 GMT</pubDate>
+            <sparkle:version>1.0.62</sparkle:version>
+            <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
+            <sparkle:phasedRolloutInterval>3600</sparkle:phasedRolloutInterval>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+        <!-- whats-new -->
+        <!-- whats-new-id: island-1-0-62 -->
+        <!-- whats-new-since: 1.0.62 -->
+        <h2>Improvements</h2>
+
+        <ul>
+          <li><strong>More timely Claude usage updates</strong></li>
+          <li><strong>Updated Kimi usage</strong>: Kimi Coding plan usage now matches what Kimi shows.</li>
+          <li><strong>Rex Remote Control prompt</strong>: When Remote Control is off, the island shows a banner. Enable it with one click, then click a session card to jump to the right tab.</li>
+          <li><strong>Smoother island animation</strong>: Opening and closing the island no longer stutters when you have several sessions, and opening starts more gently.</li>
+        </ul>
+
+        <h2>Fixes</h2>
+
+        <ul>
+          <li><strong>Reliability after using Antigravity</strong>: Using Antigravity no longer causes license errors or stalled usage updates after Vibe Island runs for several days.</li>
+          <li><strong>Codex requests</strong>: When a connected service needs you to sign in again, you can now open the sign-in page from the island and tell Codex when you’re done.</li>
+          <li><strong>Fewer Bark alerts</strong>: Long commands no longer trigger alerts just because they go quiet. Reloading session history no longer sends old alerts.</li>
+          <li><strong>Return to the right Rex pane</strong>: Clicking a session card now looks for the matching pane whether you connect directly to a remote Rex server or type ssh in Rex.</li>
+          <li><strong>Fewer false Antigravity alerts</strong>: Vibe Island keeps the last reliable reading when a lookup slows down, reducing repeated alerts about the same exhausted quota. Removed temporary accounts no longer trigger reset alerts.</li>
+          <li><strong>Bring back an open diagnostic save panel</strong>: If you switch windows or Spaces while exporting, clicking Export Diagnostic Report again now brings the existing save panel to the front instead of spinning, and you can still send feedback while it stays open.</li>
+        </ul>
+        ]]></description>
+            <sparkle:releaseNotesLink xml:lang="en">https://dl.vibeisland.app/release-notes/1.0.62/en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://dl.vibeisland.app/release-notes/1.0.62/zh-Hans.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://dl.vibeisland.app/release-notes/1.0.62/zh-Hant.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://dl.vibeisland.app/release-notes/1.0.62/ja.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://dl.vibeisland.app/release-notes/1.0.62/ko.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://dl.vibeisland.app/release-notes/1.0.62/fr.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://dl.vibeisland.app/release-notes/1.0.62/de.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419">https://dl.vibeisland.app/release-notes/1.0.62/es.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-BR">https://dl.vibeisland.app/release-notes/1.0.62/pt-BR.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://dl.vibeisland.app/release-notes/1.0.62/ru.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="he">https://dl.vibeisland.app/release-notes/1.0.62/he.html</sparkle:releaseNotesLink>
+            <enclosure url="https://dl.vibeisland.app/VibeIsland-1.0.62.dmg" length="52998056" type="application/octet-stream" sparkle:edSignature="1AqHE8szE6lFoXYUHaviBuZv3uf17Q33EibcTlwTsSnV8Kt420AJnpP0fWx+rjxXe+My2nC1+ucCQUwkRFaKDw==" />
+        </item>
+
+        <item>
             <title>Version 1.0.61</title>
             <pubDate>Tue, 22 Dec 2026 16:44:44 GMT</pubDate>
             <sparkle:version>1.0.61</sparkle:version>

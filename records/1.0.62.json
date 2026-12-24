@@ -1,0 +1,24 @@
+{
+  "approval": "3302a573546c",
+  "commit": "78c21af4b9c1fd2c4e15964e435ffdd199b22663",
+  "critical": false,
+  "dmg_sha256": "fbe5d69d42bb9737790dcb46890bc0b0cdea00a93b71e0d7626b8f6c88513016",
+  "feed_sha256": "df0fce0ff2e61f7c87ab638ae45a966fac06a2d0c7f10d30f946cd76895c90b0",
+  "published_at": "Thu, 24 Dec 2026 10:40:39 GMT",
+  "rollout": "hotfix",
+  "state": "published",
+  "steps": {
+    "build": "pass",
+    "freeze": "pass",
+    "notarize": "pass",
+    "objects": "pass",
+    "publishable": "pass",
+    "remote-agents": "pass",
+    "signature": "pass",
+    "symbols": "pass",
+    "tag": "pass",
+    "tests": "pass",
+    "upgrade": "pass"
+  },
+  "version": "1.0.62"
+}
